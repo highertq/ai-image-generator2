@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://freeai-image.com/sitemap.xml
+
+# Block unnecessary crawling
+Disallow: /admin/
+Disallow: /private/
+Disallow: *.tmp$
+Disallow: /*.log$
